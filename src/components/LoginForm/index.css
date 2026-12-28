@@ -1,0 +1,226 @@
+.aliya-login-page {
+  min-height: 100vh;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  background: #fffaf0;
+  font-family: Arial, sans-serif;
+}
+
+.aliya-login-brand {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  padding: 65px;
+  background: linear-gradient(135deg, #851a35, #4b1022);
+}
+
+.aliya-login-brand-content {
+  max-width: 500px;
+  color: #fff5d6;
+}
+
+.aliya-login-tagline {
+  color: #ffd500;
+  font-size: 12px;
+  letter-spacing: 4px;
+  font-weight: bold;
+}
+
+.aliya-login-brand h1 {
+  font-family: Georgia, serif;
+  font-size: clamp(38px, 4vw, 60px);
+  font-weight: 400;
+  line-height: 1.15;
+  margin: 25px 0;
+}
+
+.aliya-login-brand-content p {
+  font-size: 16px;
+  line-height: 1.9;
+  color: #f4dfd4;
+}
+
+.aliya-login-decoration {
+  display: flex;
+  gap: 12px;
+  margin-top: 45px;
+  color: #ffd500;
+  font-size: 11px;
+  letter-spacing: 2px;
+}
+
+.aliya-login-content {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 45px 25px;
+}
+
+.aliya-login-card {
+  width: 100%;
+  max-width: 430px;
+}
+
+.aliya-login-logo {
+  display: block;
+  width: 115px;
+  height: 115px;
+  object-fit: contain;
+  border-radius: 50%;
+  margin: 0 auto 20px;
+}
+
+.aliya-login-overline {
+  text-align: center;
+  color: #981d38;
+  letter-spacing: 4px;
+  font-size: 11px;
+  font-weight: bold;
+}
+
+.aliya-login-card h2 {
+  color: #71152b;
+  font-family: Georgia, serif;
+  font-size: 34px;
+  font-weight: 400;
+  text-align: center;
+  margin-bottom: 10px;
+}
+
+.aliya-login-description {
+  color: #786b60;
+  text-align: center;
+  margin-bottom: 35px;
+  line-height: 1.6;
+}
+
+.aliya-login-field {
+  margin-bottom: 22px;
+}
+
+.aliya-login-field label {
+  display: block;
+  color: #541526;
+  font-size: 12px;
+  font-weight: bold;
+  letter-spacing: 1px;
+  margin-bottom: 9px;
+}
+
+.aliya-login-field input {
+  width: 100%;
+  box-sizing: border-box;
+  padding: 15px;
+  border: 1px solid #e6d5bd;
+  border-radius: 5px;
+  background: #fffdf8;
+  color: #401421;
+  outline: none;
+  font-size: 14px;
+}
+
+.aliya-login-field input:focus {
+  border-color: #991e3b;
+  box-shadow: 0 0 0 3px rgba(153, 30, 59, 0.1);
+}
+
+.aliya-password-wrapper {
+  position: relative;
+}
+
+.aliya-password-wrapper input {
+  padding-right: 65px;
+}
+
+.aliya-password-toggle {
+  position: absolute;
+  right: 12px;
+  top: 50%;
+  transform: translateY(-50%);
+  border: none;
+  background: transparent;
+  color: #851a35;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.aliya-login-button {
+  width: 100%;
+  padding: 16px;
+  background: #851a35;
+  color: #fff5d6;
+  border: none;
+  border-radius: 5px;
+  font-size: 15px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: background 0.2s ease;
+}
+
+.aliya-login-button:hover {
+  background: #5d1025;
+}
+
+.aliya-login-button:disabled {
+  opacity: 0.65;
+  cursor: not-allowed;
+}
+
+.aliya-login-error {
+  color: #b42318;
+  font-size: 13px;
+  margin-bottom: 15px;
+}
+
+.aliya-login-switch {
+  text-align: center;
+  margin-top: 28px;
+  color: #786b60;
+  font-size: 14px;
+}
+
+.aliya-login-switch a {
+  color: #8c1935;
+  font-weight: bold;
+  text-decoration: none;
+}
+
+.aliya-login-footer {
+  margin-top: 45px;
+  color: #a28b69;
+  font-size: 10px;
+  letter-spacing: 2px;
+  text-align: center;
+}
+
+.aliya-login-loading {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #851a35;
+  background: #fffaf0;
+}
+
+@media (max-width: 768px) {
+  .aliya-login-page {
+    grid-template-columns: 1fr;
+  }
+
+  .aliya-login-brand {
+    min-height: 260px;
+    padding: 30px;
+  }
+
+  .aliya-login-brand h1 {
+    font-size: 36px;
+  }
+
+  .aliya-login-decoration {
+    margin-top: 20px;
+  }
+
+  .aliya-login-content {
+    padding: 40px 22px;
+  }
+}

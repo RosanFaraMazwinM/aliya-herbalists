@@ -1,0 +1,309 @@
+
+/* =================================
+   ALIYA HERBALS - SIGNUP PAGE
+================================= */
+
+* {
+  box-sizing: border-box;
+}
+
+.aliya-auth-page {
+  min-height: 100vh;
+  display: grid;
+  grid-template-columns: 1.05fr 0.95fr;
+  background: #faf7f0;
+  font-family: "Segoe UI", Arial, sans-serif;
+}
+
+/* LEFT BRANDING SECTION */
+
+.aliya-auth-image {
+  min-height: 100vh;
+  position: relative;
+  display: flex;
+  align-items: flex-end;
+  padding: 75px;
+  overflow: hidden;
+  background:
+    radial-gradient(ellipse at 15% 20%, rgba(221, 181, 115, 0.2), transparent 45%),
+    radial-gradient(ellipse at 90% 85%, rgba(221, 181, 115, 0.16), transparent 40%),
+    linear-gradient(145deg, #68172d 0%, #481020 55%, #2e0c19 100%);
+}
+
+.aliya-auth-image::before,
+.aliya-auth-image::after {
+  content: "";
+  position: absolute;
+  border: 1px solid rgba(230, 194, 131, 0.2);
+  border-radius: 50%;
+  pointer-events: none;
+}
+
+.aliya-auth-image::before {
+  width: 480px;
+  height: 480px;
+  top: -150px;
+  right: -170px;
+}
+
+.aliya-auth-image::after {
+  width: 350px;
+  height: 350px;
+  top: -85px;
+  right: -105px;
+}
+
+.aliya-brand-message {
+  position: relative;
+  z-index: 1;
+  max-width: 520px;
+  color: #fff9ec;
+}
+
+.aliya-brand-message h1 {
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: clamp(42px, 4.5vw, 66px);
+  line-height: 1.15;
+  font-weight: 400;
+  margin: 0 0 22px;
+  letter-spacing: -1px;
+}
+
+.aliya-brand-message p {
+  max-width: 410px;
+  color: #e8d8c6;
+  font-size: 16px;
+  line-height: 1.9;
+  margin: 0;
+}
+
+/* RIGHT CONTENT SECTION */
+
+.aliya-auth-content {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 55px 45px;
+  background:
+    radial-gradient(circle at top right, #fff4df 0%, transparent 45%),
+    #faf7f0;
+}
+
+.aliya-auth-card {
+  width: 100%;
+  max-width: 420px;
+}
+
+/* BRAND LOGO */
+
+.aliya-auth-logo {
+  display: block;
+  width: 112px;
+  height: 112px;
+  object-fit: contain;
+  border-radius: 50%;
+  margin: 0 auto 24px;
+}
+
+/* FORM HEADINGS */
+
+.aliya-overline {
+  text-align: center;
+  color: #a77b39;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 4px;
+  margin-bottom: 13px;
+}
+
+.aliya-auth-card h2 {
+  font-family: Georgia, "Times New Roman", serif;
+  color: #531326;
+  font-size: 37px;
+  line-height: 1.2;
+  font-weight: 400;
+  text-align: center;
+  margin: 0 0 12px;
+}
+
+.aliya-auth-description {
+  text-align: center;
+  color: #887d70;
+  font-size: 14px;
+  line-height: 1.7;
+  margin: 0 0 35px;
+}
+
+/* INPUT FIELDS */
+
+.aliya-form-group {
+  margin-bottom: 22px;
+}
+
+.aliya-form-group label {
+  display: block;
+  color: #4d2630;
+  font-size: 13px;
+  font-weight: 600;
+  margin-bottom: 10px;
+}
+
+.aliya-form-group input {
+  display: block;
+  width: 100%;
+  height: 51px;
+  padding: 0 17px;
+  border: 1px solid #e4d9c9;
+  border-radius: 7px;
+  background-color: #fffefa;
+  color: #421421;
+  font-size: 14px;
+  outline: none;
+  transition: all 0.25s ease;
+}
+
+.aliya-form-group input::placeholder {
+  color: #b5aaa0;
+}
+
+.aliya-form-group input:hover {
+  border-color: #c7a77b;
+}
+
+.aliya-form-group input:focus {
+  border-color: #851a35;
+  background: #ffffff;
+  box-shadow: 0 0 0 3px rgba(133, 26, 53, 0.08);
+}
+
+/* ERROR MESSAGE */
+
+.aliya-error-message {
+  color: #a32332;
+  background: #fff0ed;
+  border-left: 3px solid #a32332;
+  padding: 12px 14px;
+  border-radius: 4px;
+  font-size: 13px;
+  margin: 0 0 18px;
+}
+
+/* CREATE ACCOUNT BUTTON */
+
+.aliya-auth-button {
+  width: 100%;
+  height: 53px;
+  margin-top: 8px;
+  border: 1px solid #851a35;
+  border-radius: 7px;
+  background: linear-gradient(110deg, #851a35, #591124);
+  color: #fff9ec;
+  font-size: 14px;
+  font-weight: 700;
+  letter-spacing: 1px;
+  cursor: pointer;
+  transition: all 0.25s ease;
+}
+
+.aliya-auth-button:hover:not(:disabled) {
+  background: linear-gradient(110deg, #641328, #3d0b19);
+  box-shadow: 0 8px 20px rgba(75, 16, 34, 0.18);
+  transform: translateY(-2px);
+}
+
+.aliya-auth-button:active:not(:disabled) {
+  transform: translateY(0);
+}
+
+.aliya-auth-button:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+/* LOGIN LINK */
+
+.aliya-auth-switch {
+  text-align: center;
+  color: #887d70;
+  font-size: 14px;
+  margin-top: 28px;
+}
+
+.aliya-auth-switch a {
+  color: #851a35;
+  font-weight: 700;
+  text-decoration: none;
+  margin-left: 4px;
+}
+
+.aliya-auth-switch a:hover {
+  color: #b18a48;
+  text-decoration: underline;
+}
+
+/* FOOTER */
+
+.aliya-auth-footer {
+  text-align: center;
+  color: #ad9877;
+  font-size: 10px;
+  letter-spacing: 2.5px;
+  margin-top: 45px;
+}
+
+/* RESPONSIVE DESIGN */
+
+@media screen and (max-width: 900px) {
+  .aliya-auth-page {
+    grid-template-columns: 0.85fr 1.15fr;
+  }
+
+  .aliya-auth-image {
+    padding: 40px;
+  }
+
+  .aliya-auth-content {
+    padding: 40px 28px;
+  }
+
+  .aliya-brand-message h1 {
+    font-size: 43px;
+  }
+}
+
+@media screen and (max-width: 650px) {
+  .aliya-auth-page {
+    grid-template-columns: 1fr;
+  }
+
+  .aliya-auth-image {
+    min-height: 230px;
+    padding: 35px 25px;
+  }
+
+  .aliya-brand-message h1 {
+    font-size: 36px;
+    margin-bottom: 12px;
+  }
+
+  .aliya-brand-message p {
+    font-size: 13px;
+  }
+
+  .aliya-auth-content {
+    padding: 40px 23px;
+  }
+
+  .aliya-auth-card h2 {
+    font-size: 31px;
+  }
+
+  .aliya-auth-logo {
+    width: 95px;
+    height: 95px;
+  }
+
+  .aliya-auth-footer {
+    margin-top: 32px;
+  }
+}
